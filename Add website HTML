@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Godwin's Boost & Tech Hub | Kumasi 🔥</title>
+    <style>
+        :root {
+            --primary: #25D366;
+            --primary-dark: #128C7E;
+            --accent: #FF3366;
+            --accent-glow: #FF6B6B;
+            --bg: #0A0E17;
+            --card-bg: #121826;
+            --text: #FFFFFF;
+            --text-light: #A0B0C0;
+        }
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body {
+            font-family: 'Segoe UI', system-ui, sans-serif;
+            background: linear-gradient(135deg, var(--bg) 0%, #0f172a 100%);
+            color: var(--text);
+            line-height: 1.6;
+        }
+        .container { max-width: 1200px; margin: 0 auto; padding: 0 20px; }
+        header {
+            text-align: center;
+            padding: 100px 20px 60px;
+            background: linear-gradient(rgba(10,14,23,0.85), rgba(10,14,23,0.7)), 
+                        url('https://images.unsplash.com/photo-1611162617210-7d7a39e9b1d7?auto=format&fit=crop&q=80') center/cover no-repeat fixed;
+            border-radius: 0 0 40px 40px;
+            position: relative;
+            overflow: hidden;
+        }
+        header::before {
+            content: '';
+            position: absolute;
+            top: -50%; left: -50%; right: -50%; bottom: -50%;
+            background: radial-gradient(circle, rgba(37,213,102,0.15) 0%, transparent 70%);
+            animation: pulse 8s infinite;
+        }
+        @keyframes pulse { 0%,100% { transform: scale(1); } 50% { transform: scale(1.2); } }
+        h1 { font-size: 3.8rem; font-weight: 900; margin-bottom: 16px; letter-spacing: -1px; text-shadow: 0 0 30px rgba(255,51,102,0.6); }
+        header p { font-size: 1.5rem; max-width: 800px; margin: 0 auto 30px; color: var(--text-light); font-weight: 300; }
+        .cta-hero { 
+            background: var(--primary); 
+            color: white; 
+            padding: 18px 40px; 
+            border-radius: 60px; 
+            font-size: 1.4rem; 
+            font-weight: bold; 
+            text-decoration: none; 
+            box-shadow: 0 10px 30px rgba(37,213,102,0.5);
+            transition: all 0.4s;
+        }
+        .cta-hero:hover { transform: scale(1.08); box-shadow: 0 15px 40px rgba(37,213,102,0.7); background: var(--primary-dark); }
+        h2 { font-size: 2.8rem; text-align: center; margin: 80px 0 50px; color: var(--accent); text-shadow: 0 0 20px rgba(255,51,102,0.4); }
+        .services-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(340px, 1fr));
+            gap: 30px;
+        }
+        .card {
+            background: linear-gradient(145deg, var(--card-bg), #0f172a);
+            border-radius: 24px;
+            padding: 40px 30px;
+            border: 1px solid rgba(255,51,102,0.15);
+            transition: all 0.4s ease;
+            position: relative;
+            overflow: hidden;
+        }
+        .card::before {
+            content: '';
+            position: absolute;
+            top: -50%; left: -50%; width: 200%; height: 200%;
+            background: radial-gradient(circle at 30% 20%, rgba(255,51,102,0.12), transparent 60%);
+            transition: all 0.6s;
+        }
+        .card:hover::before { transform: scale(1.5); }
+        .card:hover { transform: translateY(-15px); border-color: var(--accent-glow); box-shadow: 0 25px 60px rgba(255,51,102,0.25); }
+        .emoji-icon { font-size: 3.5rem; margin-bottom: 20px; display: block; filter: drop-shadow(0 0 10px rgba(255,255,255,0.4)); }
+        .card h3 { font-size: 1.9rem; margin-bottom: 16px; color: white; }
+        .card p { color: var(--text-light); font-size: 1.15rem; margin-bottom: 30px; }
+        .order-btn {
+            background: var(--primary);
+            color: white;
+            padding: 16px 32px;
+            border-radius: 50px;
+            text-decoration: none;
+            font-weight: bold;
+            font-size: 1.2rem;
+            display: inline-block;
+            transition: all 0.3s;
+            box-shadow: 0 8px 25px rgba(37,213,102,0.4);
+        }
+        .order-btn:hover { background: var(--primary-dark); transform: translateY(-4px); box-shadow: 0 12px 35px rgba(37,213,102,0.6); }
+        footer {
+            text-align: center;
+            padding: 60px 20px 40px;
+            color: var(--text-light);
+            font-size: 1.1rem;
+        }
+        footer a { color: var(--primary); font-weight: bold; text-decoration: none; }
+        @media (max-width: 768px) {
+            h1 { font-size: 2.8rem; }
+            header { padding: 80px 15px 50px; }
+            h2 { font-size: 2.2rem; margin: 60px 0 40px; }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="container">
+            <h1>Godwin's Boost & Tech Hub</h1>
+            <p>Go viral. Unlock premium vibes. Level up everything — from socials to streaming & storage. Kumasi's go-to for real growth & elite access. Let's make it happen! 🔥</p>
+            <a href="https://wa.me/233552894715?text=Hi%20Godwin,%20let's%20level%20up!" class="cta-hero">Start Now</a>
+        </div>
+    </header>
+
+    <div class="container">
+        <h2>Social Media Domination</h2>
+        <div class="services-grid">
+            <div class="card">
+                <div class="emoji-icon">📸</div>
+                <h3>Instagram Boost</h3>
+                <p>Explode followers, likes, reels views & stories. Turn heads & grow fast.</p>
+                <a href="https://wa.me/233552894715?text=Hi%20Godwin,%20boost%20my%20Instagram!" class="order-btn">Order Now</a>
+            </div>
+
+            <div class="card">
+                <div class="emoji-icon">👍</div>
+                <h3>Facebook Boost</h3>
+                <p>Page likes, reactions, shares & massive reach. Build your empire.</p>
+                <a href="https://wa.me/233552894715?text=Hi%20Godwin,%20boost%20my%20Facebook!" class="order-btn">Order Now</a>
+            </div>
+
+            <div class="card">
+                <div class="emoji-icon">🎵</div>
+                <h3>TikTok Boost</h3>
+                <p>For You Page domination. Followers, likes, views — go viral overnight.</p>
+                <a href="https://wa.me/233552894715?text=Hi%20Godwin,%20boost%20my%20TikTok!" class="order-btn">Order Now</a>
+            </div>
+
+            <div class="card">
+                <div class="emoji-icon">👻</div>
+                <h3>Snapchat Boost</h3>
+                <p>Story views, followers & spotlight magic. Stay on top of the Snap game.</p>
+                <a href="https://wa.me/233552894715?text=Hi%20Godwin,%20boost%20my%20Snapchat!" class="order-btn">Order Now</a>
+            </div>
+
+            <div class="card">
+                <div class="emoji-icon">🐦</div>
+                <h3>Twitter (X) Boost</h3>
+                <p>Followers, retweets, impressions. Make your voice trend.</p>
+                <a href="https://wa.me/233552894715?text=Hi%20Godwin,%20boost%20my%20Twitter!" class="order-btn">Order Now</a>
+            </div>
+
+            <div class="card">
+                <div class="emoji-icon">📺</div>
+                <h3>YouTube Boost</h3>
+                <p>Subs, views, watch hours. Grow your channel like a pro.</p>
+                <a href="https://wa.me/233552894715?text=Hi%20Godwin,%20boost%20my%20YouTube!" class="order-btn">Order Now</a>
+            </div>
+
+            <div class="card">
+                <div class="emoji-icon">🚀</div>
+                <h3>Any Platform Boost</h3>
+                <p>Telegram, LinkedIn, Twitch, Discord & more. Name it, we grow it.</p>
+                <a href="https://wa.me/233552894715?text=Hi%20Godwin,%20boost%20my%20platform!" class="order-btn">Order Now</a>
+            </div>
+        </div>
+
+        <h2>Unlock Premium Tech Power</h2>
+        <div class="services-grid">
+            <div class="card">
+                <div class="emoji-icon">🤖</div>
+                <h3>WhatsApp Bot</h3>
+                <p>Auto-replies, broadcasts, business magic. Your WhatsApp on steroids.</p>
+                <a href="https://wa.me/233552894715?text=Hi%20Godwin,%20I%20want%20a%20WhatsApp%20Bot!" class="order-btn">Order Now</a>
+            </div>
+
+            <div class="card">
+                <div class="emoji-icon">🎟️</div>
+                <h3>iTunes E-Code</h3>
+                <p>Apps, music, movies — instant codes, any amount.</p>
+                <a href="https://wa.me/233552894715?text=Hi%20Godwin,%20I%20need%20iTunes%20E-Code!" class="order-btn">Order Now</a>
+            </div>
+
+            <div class="card">
+                <div class="emoji-icon">📺</div>
+                <h3>Netflix Account</h3>
+                <p>Premium access, HD, multi-screens. Stream without limits.</p>
+                <a href="https://wa.me/233552894715?text=Hi%20Godwin,%20I%20want%20Netflix!" class="order-btn">Order Now</a>
+            </div>
+
+            <div class="card">
+                <div class="emoji-icon">🎧</div>
+                <h3>Apple Music</h3>
+                <p>Ad-free vibes, family plans, offline downloads. Pure sound.</p>
+                <a href="https://wa.me/233552894715?text=Hi%20Godwin,%20I%20want%20Apple%20Music!" class="order-btn">Order Now</a>
+            </div>
+
+            <div class="card">
+                <div class="emoji-icon">☁️</div>
+                <h3>iCloud Storage</h3>
+                <p>50GB to 2TB+. Keep memories safe & synced forever.</p>
+                <a href="https://wa.me/233552894715?text=Hi%20Godwin,%20I%20need%20iCloud%20Storage!" class="order-btn">Order Now</a>
+            </div>
+
+            <div class="card">
+                <div class="emoji-icon">🎵</div>
+                <h3>Spotify Premium</h3>
+                <p>No ads, offline mode, unlimited skips. Music your way.</p>
+                <a href="https://wa.me/233552894715?text=Hi%20Godwin,%20I%20want%20Spotify%20Premium!" class="order-btn">Order Now</a>
+            </div>
+        </div>
+    </div>
+
+    <footer>
+        <p>Ready to dominate? Hit me up: <a href="https://wa.me/233552894715">+233 55 289 4715</a></p>
+        <p>Kumasi, Ghana • Lightning Fast • MoMo Ready</p>
+    </footer>
+</body>
+</html>
